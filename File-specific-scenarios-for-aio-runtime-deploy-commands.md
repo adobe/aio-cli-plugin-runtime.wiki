@@ -24,4 +24,5 @@ If this flag is not passed with the command, the aio cli looks for a file called
 
 
 
-### 3. The `report`, `undeploy` and `report` subcommands of aio runtime deploy work with the manifest and deployment files in a similar way as explained above.
+### 3. Subcommands
+The `report`, `undeploy` and `report` subcommands of aio runtime deploy work with the manifest and deployment files in a similar way as explained above.
