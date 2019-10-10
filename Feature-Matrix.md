@@ -27,7 +27,7 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 |                  | logs    | ✅⚠️ | Implementation for the `--last` and `--strip` flags is missing |
 |                  | result  | ✅⚠️ | Implementation for the `--last` flag is missing |
 |                  | poll    | ❌ | exists in the Go client, not in the OW API |
-| **package**      | list    | ✅⚠️ | Implementation for the `--name-sort` flag is missing |
+| **package**      | list    | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--summary` flag and optional `[FIELD_FILTER]` arg is missing |
 |                  | create  | ✅ | |
 |                  | refresh | ❌ | exists in the Go client, but should be removed since it never has worked or will ever work |
@@ -38,7 +38,7 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 |                  | delete  | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--summary` flag is missing |
 |                  | invoke  | ✅ | |
-|                  | list    | ✅⚠️ | Implementation for the `--name-sort` flag and optional `[PACKAGE_NAME]` arg is missing |
+|                  | list    | ✅ | Implementation optional `[PACKAGE_NAME]` arg is missing |
 |                  | update  | ✅ | |
 | **route (api)**  | create  | ✅⚠️ | Implementation for the `--config-file` flag is missing |
 |                  | delete  | ✅ | |
@@ -52,17 +52,17 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 |                  | delete  | ✅ | |
 |                  | fire    | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--summary` flag and `FIELD_FILTER` optional arg is missing |
-|                  | list    | ✅⚠️ | Implementation for the `--name-sort` flag is missing |
+|                  | list    | ✅ | |
 |                  | update  | ✅ | |
 | **rule**         | create  | ✅ | |
 |                  | delete  | ✅⚠️ | Implementation for the  `--disable` flag is missing |
 |                  | disable | ✅ | |
 |                  | enable  | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--summary` flag is missing |
-|                  | list    | ✅⚠️ | Implementation for the `--name-sort` flag is missing |
+|                  | list    | ✅  | |
 |                  | status  | ✅  | |
 |                  | update  | ✅ | |
-| **namespace**    | get     | ✅⚠️ | Implementation for the `--name-sort` flag is missing |
+| **namespace**    | get     | ✅ | |
 |                  | list    | ✅ | |
 | **list**         | (no arg)| ✅ | aliased to `namespace:get` |
 
