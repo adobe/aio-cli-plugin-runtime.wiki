@@ -12,8 +12,8 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 
 | Command      | Subcommand or Feature   | Implemented    | Notes         |
 | :---         | :---                    |     :---       | :---          |
-| **deploy**   | (actions)          | ✅⚠️ | Implementation for the ` --docker` , `--native` and `--feed` flags is missing |
-|              | (triggers)         | ✅⚠️ | Implementation for the `--feed` and `--credentials` flags is missing |
+| **deploy**   | (actions)          | ✅⚠️ | Implementation for the ` --docker` and `--native` flags is missing |
+|              | (triggers)         | ✅⚠️ | Implementation for the `--credentials` flags is missing |
 |              | (rules)            | ✅ |  |
 |              | (apis)             | ✅ |  |
 |              | (version)          | ❌ |  |
