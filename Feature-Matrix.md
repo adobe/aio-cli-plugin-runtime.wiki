@@ -48,7 +48,7 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 | **property**     | get     | ✅ | exists in the Go client, not in the OW API |
 |                  | set     | ✅ | exists in the Go client, not in the OW API |
 |                  | unset   | ✅ | exists in the Go client, not in the OW API |
-| **trigger**      | create  | ✅⚠️ | Implementation for the `--feed` flag is missing |
+| **trigger**      | create  | ✅ | |
 |                  | delete  | ✅ | |
 |                  | fire    | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--summary` flag and `FIELD_FILTER` optional arg is missing |
