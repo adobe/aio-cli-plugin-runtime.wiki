@@ -13,17 +13,18 @@ The `wskdeploy` command expects a manifest file for deployment. If the path to a
 More details can be found at [ File Specific Scenarios](https://github.com/adobe/aio-cli-plugin-runtime/wiki/File-specific-scenarios-for-aio-runtime-deploy-commands)
 
 
-In order to use the aio cli runtime plugins, the `.wskprops` file needs to be set up.
+In order to use the aio cli runtime plugin, the `.wskprops` file needs to be set up, or the credentials set in the aio config:
+```
+aio config:set runtime.auth MY_RUNTIME_AUTH
+aio config:set runtime.namespace MY_RUNTIME_NAMESPACE
+aio config:set runtime.apihost https://adobeioruntime.net
+```
 
-**Plugin installation instructions**
+**The runtime plugin is included with the Adobe I/O CLI**
 
 1.  Install the aio cli
 ```sh 
   npm install -g @adobe/aio-cli
-```
-2.  Install aio cli runtime plugin
-```sh
-  aio plugins install @adobe/aio-cli-plugin-runtime
 ```
 
 Any `Bugs/Issues` for the aio cli runtime plugin can be filed [here](https://github.com/adobe/aio-cli-plugin-runtime/issues)
