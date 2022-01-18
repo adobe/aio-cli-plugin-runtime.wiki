@@ -40,7 +40,7 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 |                  | invoke  | ✅ | |
 |                  | list    | ✅ | Implementation optional `[PACKAGE_NAME]` arg is missing |
 |                  | update  | ✅ | |
-| **route (api)**  | create  | ✅⚠️ | Implementation for the `--config-file` flag is missing |
+| **route (api)**  | create  | ✅ |  |
 |                  | delete  | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--format` and `--full` flags is missing |
 |                  | list    | ✅⚠️ | Implementation for the `--full` and `--name-sort` flags is missing |
