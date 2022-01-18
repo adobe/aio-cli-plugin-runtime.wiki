@@ -34,7 +34,7 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 |                  | bind    | ✅ | exists in the Go client, not in the OW API |
 |                  | delete  | ✅ | |
 |                  | update  | ✅ | |
-| **action**       | create  | ✅⚠️ | 1. Implementation for the  `--copy` ,` --docker` and `--native` flags is missing 2. Future: Implement `--concurrency` flag |
+| **action**       | create  | ✅⚠️ | 1. Implementation for the `--native` flag is missing 2. `--copy` flag [pending](https://github.com/adobe/aio-cli-plugin-runtime/pull/255) 2. Future: Implement `--concurrency` flag |
 |                  | delete  | ✅ | |
 |                  | get     | ✅⚠️ | Implementation for the `--summary` flag is missing |
 |                  | invoke  | ✅ | |
