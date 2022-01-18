@@ -18,9 +18,9 @@ We need to discuss whether we should implement these features in the Adobe I/O C
 |              | (apis)             | ✅ |  |
 |              | (version)          | ❌ |  |
 |              | (undeploy)         | ✅ |  |
-|              | (sync)             | ✅ | Implement the syncing of projects with dependencies . Implement addition of annotations to rules before deployment |
-|              | (report)           | ✅⚠️ | Implement deployment of annotations for actions and triggers in runtime deploy and runtime deploy report |
-|              | (export)           | ✅ | Implement the export of projects with dependencies |
+|              | (sync)             | ✅⚠️| Implement the syncing of projects with dependencies . Implement addition of annotations to rules before deployment |
+|              | (report)           | ✅⚠️| Implement deployment of annotations for actions and triggers in runtime deploy and runtime deploy report |
+|              | (export)           | ✅⚠️| Implement the export of projects with dependencies |
 |              | (flags)            | ✅⚠️| Implement the `--namespace `, `--managed`, `--project`, `--apihost`, `--auth`, `--config` and `--strict` flags  |
 | **activation**   | get      | ✅⚠️ | Implementation for the `--last` and `--summary` flags and `FIELD_FILTER` optional arg is missing |
 |                  | list    | ✅⚠️ | Implementation for the `--full` flag is missing |
